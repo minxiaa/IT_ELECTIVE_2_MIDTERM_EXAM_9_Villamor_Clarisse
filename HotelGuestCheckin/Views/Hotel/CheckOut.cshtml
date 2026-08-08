@@ -1,0 +1,22 @@
+﻿@model HotelGuestCheckin.Models.Entities.Guest
+
+<h2>Check Out Guest</h2>
+
+<div class="alert alert-warning">
+    <strong>Are you sure you want to check out this guest?</strong>
+</div>
+
+<div class="card mb-3">
+    <div class="card-body">
+        <p><strong>Guest #:</strong> @Model.GuestNumber</p>
+        <p><strong>Name:</strong> @Model.FirstName @Model.LastName</p>
+        <p><strong>Room:</strong> @Model.RoomNumber</p>
+        <p><strong>Status:</strong> @Model.Status</p>
+    </div>
+</div>
+
+<form asp-action="CheckOut" method="post">
+    <input type="hidden" asp-for="Id" />
+    <button type="submit" class="btn btn-danger">Confirm Check Out</button>
+    <a asp-action="Index" class="btn btn-secondary">Cancel</a>
+</form>
