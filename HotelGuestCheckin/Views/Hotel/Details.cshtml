@@ -1,7 +1,8 @@
 ﻿@model HotelGuestCheckin.Models.Entities.Guest
 
-<h2>Guest Details</h2>
+<h2 class="title-general">Guest Details</h2>
 
+<div class="detail-body">
 <div class="card shadow-sm mb-3">
     <div class="card-header bg-primary text-white">
         Guest Information
@@ -43,6 +44,7 @@
             <dd class="col-sm-9">@Model.Notes</dd>
         </dl>
     </div>
+</div>
 </div>
 
 <a asp-action="Index" class="btn btn-secondary">Back to List</a>

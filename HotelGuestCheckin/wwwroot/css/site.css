@@ -1,19 +1,36 @@
 body {
-    min-height: 100vh;
-    margin: 0;
+    min-height: 100vh; 
+    margin: 0; 
+     
+     
+    
+    background: linear-gradient(135deg, #d0f9ff, #d0f9ff);
     background-color: #4facfe;
     background: linear-gradient(135deg, #d0f9ff, #d0f9ff);
-
+}
     .navbar {
         background: linear-gradient(135deg, #579fdf, #37c3ff);
     }
 
+.title-general {
+    color: #579fdf;
+    margin-bottom: 20px;
+    margin-top: 20px;
+}
     .navbar-brand {
-        color: white;
+        color: aliceblue;
+        font-size: 45px;
+        font-family:'Blackadder ITC';
+        margin-right: 50px;
+        font-weight: 700;
+        box-shadow: 0px 3px 0px 
+        
     }
 
     .nav-link {
         color: white;
+        font-size: 20px;
+
     }
 
     .auth-background {
@@ -83,7 +100,7 @@ body {
     }
 
     .btn-danger {
-        background: linear-gradient(135deg, #579fdf, #37c3ff);
+        background: linear-gradient(135deg, #97b7ff, #7396ff);
         border-color: aliceblue;
         color: white;
     }
@@ -94,10 +111,73 @@ body {
         color: white;
     }
 
-    .tbl-dark {
-        background: linear-gradient(135deg, #6096ff, #579fdf);
+.btn-secondary {
+    background: linear-gradient(135deg, #b4b7e5, #9eb3e1);
+    border-color: aliceblue;
+    color: white;
+}
+
+    
+
+    .custom-table th {
+        background: linear-gradient(135deg, #88ceff, #a7caff);
+        color: white;
+        padding: 10px;
     }
 
+.custom-table td {
+    background: linear-gradient(135deg, #88ceff, #a7caff);
+    color: white;
+    padding: 10px;
+}
+    
     .auth-card a:hover {
         text-decoration: underline;
     }
+
+.bg-primary {
+    background: linear-gradient(135deg, #88ceff, #a7caff);
+}
+
+.card-body {
+    color: #579fdf;
+    font-family:'Bell MT';
+    
+    background-color: #eefdff;
+
+
+
+}
+
+.detail-body {
+    max-width: 1000px;
+   
+  
+}
+
+.row{
+    margin: 30px;
+}
+
+.alert-warning {
+    background: linear-gradient(180deg, #e8fffb, #e8ffef);
+    border-color: #a7caff;
+    color: #579fdf;
+    padding: 30px;
+    border-radius: 20px;
+    font-size: 20px;
+    font-family:'Times New Roman', Times, serif;
+}
+
+.form-group {
+    color: #579fdf;
+}
+
+.form-control {
+    color: #579fdf;
+}
+
+.create-body{
+    max-width: 900px;
+    
+}
